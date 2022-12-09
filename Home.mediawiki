@@ -185,13 +185,6 @@ for child in root:
 
 Bei einer Fehlermeldung wegen fehlenden Gstreamer Plugins kann der folgende Befehl helfen.
 
-{{{#!vorlage Befehl
+```
 sudo apt-get install gstreamer1.0-plugins-bad
-}}}
-
-= Links =
-
- * [dropbox:s/1nk20f6e31lzvav/myRadioD.tar.gz?dl=1:64bit App] {de} {dl} (entpacken und im entpackten Ordner myRadioD starten.)
- * [github:Axel-Erfurt/InternetRadioDeutsch:deutsche Projektseite auf GitHub] {de}
-
-#tag: Howto
+```
